@@ -41,6 +41,10 @@ const pages = {
                         <h4 class="feature-item-header">Compare Permission Sets</h4>
                         <p class="feature-item-text">Compare Permission Sets including Assigned Apps and Flows</p>
                     </li>
+                    <li class="feature-item orange">
+                        <h4 class="feature-item-header">Compare User Access</h4>
+                        <p class="feature-item-text">Side-by-side matrix comparisons of two users across assignments and entities</p>
+                    </li>
                     <li class="feature-item purple">
                         <h4 class="feature-item-header">Create Users</h4>
                         <p class="feature-item-text">Create users with mapped assignments in one go</p>
