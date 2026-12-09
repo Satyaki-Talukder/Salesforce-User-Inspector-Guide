@@ -22,6 +22,7 @@ function getPrivacyPolicyPage() {
                             <li>Apps, Flows access and Tab Visibility</li>
                             <li>Object and field-level permissions</li>
                             <li>Record-level access and sharing information</li>
+                            <li>User access comparison details across multiple users and system entities</li>
                             <li>Data you provide when creating users, such as user details and their mapped assignments</li>
                         </ul>
                     </div>

@@ -3,9 +3,19 @@
 // Version to release notes mapping (descending order)
 const releaseNotes = [
     {
+        version: '2.5.0',
+        date: '2nd December, 2026',
+        tags: ['Latest'],
+        features: [
+            "Introduced Compare User Access as a new feature.",
+            "Run side-by-side matrix comparisons of two users based on assignments and system entities.",
+            "Added clickable entity names that open entity details in a new tab in Salesforce.",
+            "Various other UI refinements and performance improvements."
+        ]
+    },
+    {
         version: '2.4.0',
         date: '2nd November, 2026',
-        tags: ['Latest'],
         features: [
             'Introduced Peer Sync as a new main menu.',
             'Select a source user and target user(s), then choose accesses to sync - Role, Profile, Permission Sets, Groups, etc.',

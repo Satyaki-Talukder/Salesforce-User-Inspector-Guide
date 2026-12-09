@@ -21,6 +21,7 @@ function getDocumentationPage() {
                             <li>Check Apps and Flows access and Tab Visibility</li>
                             <li>Analyze object and field-level permissions along with their source</li>
                             <li>Analyze a user's record-level access, ownership, OWD of the object, and how the record is shared.</li>
+                            <li>Compare User Access via side-by-side matrix comparisons of two users across assignments and system entities</li>
                             <li>Compare Permission Sets access differences, including Assigned Apps and Flows</li>
                             <li>Create users manually or by pasting details from Excel/CSV, with mapped assignments applied automatically, in bulk using composite API.</li>
                             <li>Sync accesses from a source user to target user(s) using Peer Sync.</li>
